@@ -1,0 +1,9 @@
+{
+  "name": "englishapp",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "crow",
+    "mongo-cxx-driver",
+    "nlohmann-json"
+  ]
+}
